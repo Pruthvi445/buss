@@ -1,0 +1,420 @@
+{
+  "buses": [
+    {
+      "journeyId": "BUS001",
+      "busName": "Redline Travels Premium",
+      "serviceType": "Premium AC Sleeper (2+1)",
+      "route": {
+        "from": "PUNE",
+        "to": "MUMBAI",
+        "distance": "150 KM",
+        "duration": "3h 30m",
+        "departure": {
+          "time": "08:00 AM",
+          "point": "Swargate Bus Stand",
+          "city": "Pune"
+        },
+        "arrival": {
+          "time": "11:30 AM",
+          "point": "Dadar Bus Stand",
+          "city": "Mumbai"
+        },
+        "stops": ["Hinjewadi", "Khopoli", "Panvel"]
+      },
+      "amenities": ["AC", "Charging Point", "Water Bottle", "Blanket", "Reading Light"],
+      "bus": {
+        "totalSeats": 40,
+        "seats": [
+      { "id": "UL1", "row": 1, "side": "left", "level": "upper", "status": "available", "price": 600 },
+      { "id": "UL2", "row": 1, "side": "left", "level": "upper", "status": "available", "price": 600 },
+      { "id": "UL3", "row": 2, "side": "left", "level": "upper", "status": "available", "price": 600 },
+      { "id": "UL4", "row": 2, "side": "left", "level": "upper", "status": "available", "price": 600 },
+      { "id": "UL5", "row": 3, "side": "left", "level": "upper", "status": "available", "price": 600 },
+      { "id": "UL6", "row": 3, "side": "left", "level": "upper", "status": "booked", "price": 600 },
+
+      { "id": "UR1", "row": 1, "side": "right", "level": "upper", "status": "available", "price": 600 },
+      { "id": "UR2", "row": 1, "side": "right", "level": "upper", "status": "available", "price": 600 },
+      { "id": "UR3", "row": 2, "side": "right", "level": "upper", "status": "available", "price": 600 },
+      { "id": "UR4", "row": 2, "side": "right", "level": "upper", "status": "available", "price": 600 },
+      { "id": "UR5", "row": 3, "side": "right", "level": "upper", "status": "available", "price": 600 },
+      { "id": "UR6", "row": 3, "side": "right", "level": "upper", "status": "available", "price": 600 },
+      { "id": "UR7", "row": 4, "side": "right", "level": "upper", "status": "booked", "price": 600 },
+      { "id": "UR8", "row": 4, "side": "right", "level": "upper", "status": "available", "price": 600 },
+      { "id": "UR9", "row": 5, "side": "right", "level": "upper", "status": "available", "price": 600 },
+      { "id": "UR10", "row": 5, "side": "right", "level": "upper", "status": "available", "price": 600 },
+      { "id": "UR11", "row": 6, "side": "right", "level": "upper", "status": "available", "price": 600 },
+      { "id": "UR12", "row": 6, "side": "right", "level": "upper", "status": "available", "price": 600 },
+      { "id": "UR13", "row": 7, "side": "right", "level": "upper", "status": "available", "price": 600 },
+      { "id": "UR14", "row": 7, "side": "right", "level": "upper", "status": "booked", "price": 600 },
+
+      { "id": "LL1", "row": 1, "side": "left", "level": "lower", "status": "available", "price": 500 },
+      { "id": "LL2", "row": 1, "side": "left", "level": "lower", "status": "available", "price": 500 },
+      { "id": "LL3", "row": 2, "side": "left", "level": "lower", "status": "available", "price": 500 },
+      { "id": "LL4", "row": 2, "side": "left", "level": "lower", "status": "available", "price": 500 },
+      { "id": "LL5", "row": 3, "side": "left", "level": "lower", "status": "available", "price": 500 },
+      { "id": "LL6", "row": 3, "side": "left", "level": "lower", "status": "booked", "price": 500 },
+
+      { "id": "LR1", "row": 1, "side": "right", "level": "lower", "status": "available", "price": 500 },
+      { "id": "LR2", "row": 1, "side": "right", "level": "lower", "status": "available", "price": 500 },
+      { "id": "LR3", "row": 2, "side": "right", "level": "lower", "status": "available", "price": 500 },
+      { "id": "LR4", "row": 2, "side": "right", "level": "lower", "status": "available", "price": 500 },
+      { "id": "LR5", "row": 3, "side": "right", "level": "lower", "status": "available", "price": 500 },
+      { "id": "LR6", "row": 3, "side": "right", "level": "lower", "status": "available", "price": 500 },
+      { "id": "LR7", "row": 4, "side": "right", "level": "lower", "status": "booked", "price": 500 },
+      { "id": "LR8", "row": 4, "side": "right", "level": "lower", "status": "available", "price": 500 },
+      { "id": "LR9", "row": 5, "side": "right", "level": "lower", "status": "available", "price": 500 },
+      { "id": "LR10", "row": 5, "side": "right", "level": "lower", "status": "available", "price": 500 },
+      { "id": "LR11", "row": 6, "side": "right", "level": "lower", "status": "available", "price": 500 },
+      { "id": "LR12", "row": 6, "side": "right", "level": "lower", "status": "available", "price": 500 },
+      { "id": "LR13", "row": 7, "side": "right", "level": "lower", "status": "available", "price": 500 },
+      { "id": "LR14", "row": 7, "side": "right", "level": "lower", "status": "booked", "price": 500 }
+    ]
+      }
+    },
+    {
+      "journeyId": "BUS002",
+      "busName": "Redline Travels Premium",
+      "serviceType": "Premium AC Sleeper (2+1)",
+      "route": {
+        "from": "PUNE",
+        "to": "NAGPUR",
+        "distance": "650 KM",
+        "duration": "12h 00m",
+        "departure": {
+          "time": "07:00 PM",
+          "point": "Swargate Bus Stand",
+          "city": "Pune"
+        },
+        "arrival": {
+          "time": "07:00 AM",
+          "point": "Mor Bus Stand",
+          "city": "Nagpur"
+        },
+        "stops": ["Ahmednagar", "Aurangabad", "Wardha"]
+      },
+      "amenities": ["AC", "Charging Point", "Water Bottle", "Blanket", "Reading Light"],
+      "bus": {
+        "totalSeats": 40,
+        "seats": [
+          { "id": "NU1", "row": 1, "side": "left", "level": "upper", "status": "available", "price": 850 },
+          { "id": "NU2", "row": 1, "side": "left", "level": "upper", "status": "available", "price": 850 },
+          { "id": "NU3", "row": 2, "side": "left", "level": "upper", "status": "available", "price": 850 },
+          { "id": "NU4", "row": 2, "side": "left", "level": "upper", "status": "available", "price": 850 },
+          { "id": "NU5", "row": 3, "side": "left", "level": "upper", "status": "available", "price": 850 },
+          { "id": "NU6", "row": 3, "side": "left", "level": "upper", "status": "booked", "price": 850 },
+          { "id": "NU7", "row": 1, "side": "right", "level": "upper", "status": "available", "price": 850 },
+          { "id": "NU8", "row": 1, "side": "right", "level": "upper", "status": "available", "price": 850 },
+          { "id": "NU9", "row": 2, "side": "right", "level": "upper", "status": "available", "price": 850 },
+          { "id": "NU10", "row": 2, "side": "right", "level": "upper", "status": "available", "price": 850 },
+          { "id": "NL1", "row": 1, "side": "left", "level": "lower", "status": "available", "price": 750 },
+          { "id": "NL2", "row": 1, "side": "left", "level": "lower", "status": "available", "price": 750 },
+          { "id": "NL3", "row": 2, "side": "left", "level": "lower", "status": "available", "price": 750 },
+          { "id": "NL4", "row": 2, "side": "left", "level": "lower", "status": "available", "price": 750 },
+          { "id": "NL5", "row": 3, "side": "left", "level": "lower", "status": "available", "price": 750 },
+          { "id": "NL6", "row": 3, "side": "left", "level": "lower", "status": "booked", "price": 750 },
+          { "id": "NL7", "row": 1, "side": "right", "level": "lower", "status": "available", "price": 750 },
+          { "id": "NL8", "row": 1, "side": "right", "level": "lower", "status": "available", "price": 750 },
+          { "id": "NL9", "row": 2, "side": "right", "level": "lower", "status": "available", "price": 750 },
+          { "id": "NL10", "row": 2, "side": "right", "level": "lower", "status": "available", "price": 750 }
+        ]
+      }
+    },
+    {
+      "journeyId": "BUS003",
+      "busName": "Redline Travels Premium",
+      "serviceType": "Premium AC Sleeper (2+1)",
+      "route": {
+        "from": "PUNE",
+        "to": "GOA",
+        "distance": "450 KM",
+        "duration": "10h 00m",
+        "departure": {
+          "time": "10:00 PM",
+          "point": "Swargate Bus Stand",
+          "city": "Pune"
+        },
+        "arrival": {
+          "time": "08:00 AM",
+          "point": "Panaji Bus Stand",
+          "city": "Goa"
+        },
+        "stops": ["Satara", "Kolhapur", "Belgaum"]
+      },
+      "amenities": ["AC", "Charging Point", "Water Bottle", "Blanket", "Reading Light"],
+      "bus": {
+        "totalSeats": 40,
+        "seats": [
+          { "id": "GU1", "row": 1, "side": "left", "level": "upper", "status": "available", "price": 700 },
+          { "id": "GU2", "row": 1, "side": "left", "level": "upper", "status": "available", "price": 700 },
+          { "id": "GU3", "row": 2, "side": "left", "level": "upper", "status": "available", "price": 700 },
+          { "id": "GU4", "row": 2, "side": "left", "level": "upper", "status": "available", "price": 700 },
+          { "id": "GU5", "row": 3, "side": "left", "level": "upper", "status": "available", "price": 700 },
+          { "id": "GU6", "row": 3, "side": "left", "level": "upper", "status": "booked", "price": 700 },
+          { "id": "GU7", "row": 1, "side": "right", "level": "upper", "status": "available", "price": 700 },
+          { "id": "GU8", "row": 1, "side": "right", "level": "upper", "status": "available", "price": 700 },
+          { "id": "GU9", "row": 2, "side": "right", "level": "upper", "status": "available", "price": 700 },
+          { "id": "GU10", "row": 2, "side": "right", "level": "upper", "status": "available", "price": 700 },
+          { "id": "GL1", "row": 1, "side": "left", "level": "lower", "status": "available", "price": 600 },
+          { "id": "GL2", "row": 1, "side": "left", "level": "lower", "status": "available", "price": 600 },
+          { "id": "GL3", "row": 2, "side": "left", "level": "lower", "status": "available", "price": 600 },
+          { "id": "GL4", "row": 2, "side": "left", "level": "lower", "status": "available", "price": 600 },
+          { "id": "GL5", "row": 3, "side": "left", "level": "lower", "status": "available", "price": 600 },
+          { "id": "GL6", "row": 3, "side": "left", "level": "lower", "status": "booked", "price": 600 },
+          { "id": "GL7", "row": 1, "side": "right", "level": "lower", "status": "available", "price": 600 },
+          { "id": "GL8", "row": 1, "side": "right", "level": "lower", "status": "available", "price": 600 },
+          { "id": "GL9", "row": 2, "side": "right", "level": "lower", "status": "available", "price": 600 },
+          { "id": "GL10", "row": 2, "side": "right", "level": "lower", "status": "available", "price": 600 }
+        ]
+      }
+    },
+    {
+      "journeyId": "BUS004",
+      "busName": "Redline Travels Premium",
+      "serviceType": "Premium AC Sleeper (2+1)",
+      "route": {
+        "from": "PUNE",
+        "to": "BANGALORE",
+        "distance": "850 KM",
+        "duration": "14h 30m",
+        "departure": {
+          "time": "06:00 PM",
+          "point": "Swargate Bus Stand",
+          "city": "Pune"
+        },
+        "arrival": {
+          "time": "08:30 AM",
+          "point": "Majestic Bus Stand",
+          "city": "Bangalore"
+        },
+        "stops": ["Satara", "Kolhapur", "Hubli"]
+      },
+      "amenities": ["AC", "Charging Point", "Water Bottle", "Blanket", "Reading Light"],
+      "bus": {
+        "totalSeats": 40,
+        "seats": [
+          { "id": "BU1", "row": 1, "side": "left", "level": "upper", "status": "available", "price": 950 },
+          { "id": "BU2", "row": 1, "side": "left", "level": "upper", "status": "available", "price": 950 },
+          { "id": "BU3", "row": 2, "side": "left", "level": "upper", "status": "available", "price": 950 },
+          { "id": "BU4", "row": 2, "side": "left", "level": "upper", "status": "available", "price": 950 },
+          { "id": "BU5", "row": 3, "side": "left", "level": "upper", "status": "available", "price": 950 },
+          { "id": "BU6", "row": 3, "side": "left", "level": "upper", "status": "booked", "price": 950 },
+          { "id": "BU7", "row": 1, "side": "right", "level": "upper", "status": "available", "price": 950 },
+          { "id": "BU8", "row": 1, "side": "right", "level": "upper", "status": "available", "price": 950 },
+          { "id": "BU9", "row": 2, "side": "right", "level": "upper", "status": "available", "price": 950 },
+          { "id": "BU10", "row": 2, "side": "right", "level": "upper", "status": "available", "price": 950 },
+          { "id": "BL1", "row": 1, "side": "left", "level": "lower", "status": "available", "price": 850 },
+          { "id": "BL2", "row": 1, "side": "left", "level": "lower", "status": "available", "price": 850 },
+          { "id": "BL3", "row": 2, "side": "left", "level": "lower", "status": "available", "price": 850 },
+          { "id": "BL4", "row": 2, "side": "left", "level": "lower", "status": "available", "price": 850 },
+          { "id": "BL5", "row": 3, "side": "left", "level": "lower", "status": "available", "price": 850 },
+          { "id": "BL6", "row": 3, "side": "left", "level": "lower", "status": "booked", "price": 850 },
+          { "id": "BL7", "row": 1, "side": "right", "level": "lower", "status": "available", "price": 850 },
+          { "id": "BL8", "row": 1, "side": "right", "level": "lower", "status": "available", "price": 850 },
+          { "id": "BL9", "row": 2, "side": "right", "level": "lower", "status": "available", "price": 850 },
+          { "id": "BL10", "row": 2, "side": "right", "level": "lower", "status": "available", "price": 850 }
+        ]
+      }
+    },
+    {
+      "journeyId": "BUS005",
+      "busName": "Redline Travels Premium",
+      "serviceType": "Premium AC Sleeper (2+1)",
+      "route": {
+        "from": "PUNE",
+        "to": "HYDERABAD",
+        "distance": "560 KM",
+        "duration": "10h 30m",
+        "departure": {
+          "time": "09:00 PM",
+          "point": "Swargate Bus Stand",
+          "city": "Pune"
+        },
+        "arrival": {
+          "time": "07:30 AM",
+          "point": "JBS Bus Stand",
+          "city": "Hyderabad"
+        },
+        "stops": ["Solapur", "Gulbarga", "Zaheerabad"]
+      },
+      "amenities": ["AC", "Charging Point", "Water Bottle", "Blanket", "Reading Light"],
+      "bus": {
+        "totalSeats": 40,
+        "seats": [
+          { "id": "HU1", "row": 1, "side": "left", "level": "upper", "status": "available", "price": 750 },
+          { "id": "HU2", "row": 1, "side": "left", "level": "upper", "status": "available", "price": 750 },
+          { "id": "HU3", "row": 2, "side": "left", "level": "upper", "status": "available", "price": 750 },
+          { "id": "HU4", "row": 2, "side": "left", "level": "upper", "status": "available", "price": 750 },
+          { "id": "HU5", "row": 3, "side": "left", "level": "upper", "status": "available", "price": 750 },
+          { "id": "HU6", "row": 3, "side": "left", "level": "upper", "status": "booked", "price": 750 },
+          { "id": "HU7", "row": 1, "side": "right", "level": "upper", "status": "available", "price": 750 },
+          { "id": "HU8", "row": 1, "side": "right", "level": "upper", "status": "available", "price": 750 },
+          { "id": "HU9", "row": 2, "side": "right", "level": "upper", "status": "available", "price": 750 },
+          { "id": "HU10", "row": 2, "side": "right", "level": "upper", "status": "available", "price": 750 },
+          { "id": "HL1", "row": 1, "side": "left", "level": "lower", "status": "available", "price": 650 },
+          { "id": "HL2", "row": 1, "side": "left", "level": "lower", "status": "available", "price": 650 },
+          { "id": "HL3", "row": 2, "side": "left", "level": "lower", "status": "available", "price": 650 },
+          { "id": "HL4", "row": 2, "side": "left", "level": "lower", "status": "available", "price": 650 },
+          { "id": "HL5", "row": 3, "side": "left", "level": "lower", "status": "available", "price": 650 },
+          { "id": "HL6", "row": 3, "side": "left", "level": "lower", "status": "booked", "price": 650 },
+          { "id": "HL7", "row": 1, "side": "right", "level": "lower", "status": "available", "price": 650 },
+          { "id": "HL8", "row": 1, "side": "right", "level": "lower", "status": "available", "price": 650 },
+          { "id": "HL9", "row": 2, "side": "right", "level": "lower", "status": "available", "price": 650 },
+          { "id": "HL10", "row": 2, "side": "right", "level": "lower", "status": "available", "price": 650 }
+        ]
+      }
+    },
+    {
+      "journeyId": "BUS006",
+      "busName": "Redline Travels Premium",
+      "serviceType": "Premium AC Sleeper (2+1)",
+      "route": {
+        "from": "PUNE",
+        "to": "DELHI",
+        "distance": "1500 KM",
+        "duration": "24h 00m",
+        "departure": {
+          "time": "05:00 PM",
+          "point": "Swargate Bus Stand",
+          "city": "Pune"
+        },
+        "arrival": {
+          "time": "05:00 PM",
+          "point": "ISBT Kashmere Gate",
+          "city": "Delhi"
+        },
+        "stops": ["Mumbai", "Vadodara", "Jaipur"]
+      },
+      "amenities": ["AC", "Charging Point", "Water Bottle", "Blanket", "Reading Light"],
+      "bus": {
+        "totalSeats": 40,
+        "seats": [
+          { "id": "DU1", "row": 1, "side": "left", "level": "upper", "status": "available", "price": 1500 },
+          { "id": "DU2", "row": 1, "side": "left", "level": "upper", "status": "available", "price": 1500 },
+          { "id": "DU3", "row": 2, "side": "left", "level": "upper", "status": "available", "price": 1500 },
+          { "id": "DU4", "row": 2, "side": "left", "level": "upper", "status": "available", "price": 1500 },
+          { "id": "DU5", "row": 3, "side": "left", "level": "upper", "status": "available", "price": 1500 },
+          { "id": "DU6", "row": 3, "side": "left", "level": "upper", "status": "booked", "price": 1500 },
+          { "id": "DU7", "row": 1, "side": "right", "level": "upper", "status": "available", "price": 1500 },
+          { "id": "DU8", "row": 1, "side": "right", "level": "upper", "status": "available", "price": 1500 },
+          { "id": "DU9", "row": 2, "side": "right", "level": "upper", "status": "available", "price": 1500 },
+          { "id": "DU10", "row": 2, "side": "right", "level": "upper", "status": "available", "price": 1500 },
+          { "id": "DL1", "row": 1, "side": "left", "level": "lower", "status": "available", "price": 1300 },
+          { "id": "DL2", "row": 1, "side": "left", "level": "lower", "status": "available", "price": 1300 },
+          { "id": "DL3", "row": 2, "side": "left", "level": "lower", "status": "available", "price": 1300 },
+          { "id": "DL4", "row": 2, "side": "left", "level": "lower", "status": "available", "price": 1300 },
+          { "id": "DL5", "row": 3, "side": "left", "level": "lower", "status": "available", "price": 1300 },
+          { "id": "DL6", "row": 3, "side": "left", "level": "lower", "status": "booked", "price": 1300 },
+          { "id": "DL7", "row": 1, "side": "right", "level": "lower", "status": "available", "price": 1300 },
+          { "id": "DL8", "row": 1, "side": "right", "level": "lower", "status": "available", "price": 1300 },
+          { "id": "DL9", "row": 2, "side": "right", "level": "lower", "status": "available", "price": 1300 },
+          { "id": "DL10", "row": 2, "side": "right", "level": "lower", "status": "available", "price": 1300 }
+        ]
+      }
+    },
+    {
+      "journeyId": "BUS007",
+      "busName": "Redline Travels Premium",
+      "serviceType": "Premium AC Sleeper (2+1)",
+      "route": {
+        "from": "PUNE",
+        "to": "AHMEDABAD",
+        "distance": "650 KM",
+        "duration": "12h 00m",
+        "departure": {
+          "time": "08:00 PM",
+          "point": "Swargate Bus Stand",
+          "city": "Pune"
+        },
+        "arrival": {
+          "time": "08:00 AM",
+          "point": "Geeta Mandir Bus Stand",
+          "city": "Ahmedabad"
+        },
+        "stops": ["Mumbai", "Vapi", "Surat"]
+      },
+      "amenities": ["AC", "Charging Point", "Water Bottle", "Blanket", "Reading Light"],
+      "bus": {
+        "totalSeats": 40,
+        "seats": [
+          { "id": "AU1", "row": 1, "side": "left", "level": "upper", "status": "available", "price": 800 },
+          { "id": "AU2", "row": 1, "side": "left", "level": "upper", "status": "available", "price": 800 },
+          { "id": "AU3", "row": 2, "side": "left", "level": "upper", "status": "available", "price": 800 },
+          { "id": "AU4", "row": 2, "side": "left", "level": "upper", "status": "available", "price": 800 },
+          { "id": "AU5", "row": 3, "side": "left", "level": "upper", "status": "available", "price": 800 },
+          { "id": "AU6", "row": 3, "side": "left", "level": "upper", "status": "booked", "price": 800 },
+          { "id": "AU7", "row": 1, "side": "right", "level": "upper", "status": "available", "price": 800 },
+          { "id": "AU8", "row": 1, "side": "right", "level": "upper", "status": "available", "price": 800 },
+          { "id": "AU9", "row": 2, "side": "right", "level": "upper", "status": "available", "price": 800 },
+          { "id": "AU10", "row": 2, "side": "right", "level": "upper", "status": "available", "price": 800 },
+          { "id": "AL1", "row": 1, "side": "left", "level": "lower", "status": "available", "price": 700 },
+          { "id": "AL2", "row": 1, "side": "left", "level": "lower", "status": "available", "price": 700 },
+          { "id": "AL3", "row": 2, "side": "left", "level": "lower", "status": "available", "price": 700 },
+          { "id": "AL4", "row": 2, "side": "left", "level": "lower", "status": "available", "price": 700 },
+          { "id": "AL5", "row": 3, "side": "left", "level": "lower", "status": "available", "price": 700 },
+          { "id": "AL6", "row": 3, "side": "left", "level": "lower", "status": "booked", "price": 700 },
+          { "id": "AL7", "row": 1, "side": "right", "level": "lower", "status": "available", "price": 700 },
+          { "id": "AL8", "row": 1, "side": "right", "level": "lower", "status": "available", "price": 700 },
+          { "id": "AL9", "row": 2, "side": "right", "level": "lower", "status": "available", "price": 700 },
+          { "id": "AL10", "row": 2, "side": "right", "level": "lower", "status": "available", "price": 700 }
+        ]
+      }
+    },
+    {
+      "journeyId": "BUS008",
+      "busName": "Redline Travels Premium",
+      "serviceType": "Premium AC Sleeper (2+1)",
+      "route": {
+        "from": "PUNE",
+        "to": "CHENNAI",
+        "distance": "1200 KM",
+        "duration": "20h 00m",
+        "departure": {
+          "time": "04:00 PM",
+          "point": "Swargate Bus Stand",
+          "city": "Pune"
+        },
+        "arrival": {
+          "time": "12:00 PM",
+          "point": "CMBT Koyambedu",
+          "city": "Chennai"
+        },
+        "stops": ["Kolhapur", "Bengaluru", "Vellore"]
+      },
+      "amenities": ["AC", "Charging Point", "Water Bottle", "Blanket", "Reading Light"],
+      "bus": {
+        "totalSeats": 40,
+        "seats": [
+          { "id": "CU1", "row": 1, "side": "left", "level": "upper", "status": "available", "price": 1200 },
+          { "id": "CU2", "row": 1, "side": "left", "level": "upper", "status": "available", "price": 1200 },
+          { "id": "CU3", "row": 2, "side": "left", "level": "upper", "status": "available", "price": 1200 },
+          { "id": "CU4", "row": 2, "side": "left", "level": "upper", "status": "available", "price": 1200 },
+          { "id": "CU5", "row": 3, "side": "left", "level": "upper", "status": "available", "price": 1200 },
+          { "id": "CU6", "row": 3, "side": "left", "level": "upper", "status": "booked", "price": 1200 },
+          { "id": "CU7", "row": 1, "side": "right", "level": "upper", "status": "available", "price": 1200 },
+          { "id": "CU8", "row": 1, "side": "right", "level": "upper", "status": "available", "price": 1200 },
+          { "id": "CU9", "row": 2, "side": "right", "level": "upper", "status": "available", "price": 1200 },
+          { "id": "CU10", "row": 2, "side": "right", "level": "upper", "status": "available", "price": 1200 },
+          { "id": "CL1", "row": 1, "side": "left", "level": "lower", "status": "available", "price": 1000 },
+          { "id": "CL2", "row": 1, "side": "left", "level": "lower", "status": "available", "price": 1000 },
+          { "id": "CL3", "row": 2, "side": "left", "level": "lower", "status": "available", "price": 1000 },
+          { "id": "CL4", "row": 2, "side": "left", "level": "lower", "status": "available", "price": 1000 },
+          { "id": "CL5", "row": 3, "side": "left", "level": "lower", "status": "available", "price": 1000 },
+          { "id": "CL6", "row": 3, "side": "left", "level": "lower", "status": "booked", "price": 1000 },
+          { "id": "CL7", "row": 1, "side": "right", "level": "lower", "status": "available", "price": 1000 },
+          { "id": "CL8", "row": 1, "side": "right", "level": "lower", "status": "available", "price": 1000 },
+          { "id": "CL9", "row": 2, "side": "right", "level": "lower", "status": "available", "price": 1000 },
+          { "id": "CL10", "row": 2, "side": "right", "level": "lower", "status": "available", "price": 1000 }
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "totalBuses": 8,
+    "destinations": ["MUMBAI", "NAGPUR", "GOA", "BANGALORE", "HYDERABAD", "DELHI", "AHMEDABAD", "CHENNAI"],
+    "priceRange": {
+      "upper": "450-1500",
+      "lower": "400-1300"
+    },
+    "totalAvailableSeats": 280
+  }
+}
